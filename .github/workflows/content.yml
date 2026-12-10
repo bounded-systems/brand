@@ -21,6 +21,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
         with:
           repository: bounded-systems/string-audit
+          # Pinned, so the gate's rules change here only by a commit here (#48). This is string-audit main as of
+          # 2026-12-10, the rules this workflow was already running. Bump it deliberately, with what changed.
+          ref: 2853ad378d02c65d319176ae8977ffc9e619bacf
           path: string-audit
 
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
