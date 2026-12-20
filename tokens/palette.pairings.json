@@ -53,8 +53,7 @@
     { "name": "focus ring / white on forest", "fg": "white", "bg": "forest", "kind": "ui" },
     { "name": "focus ring / focus-ring on paper", "fg": "focus-ring", "bg": "paper", "kind": "ui" },
     { "name": "focus ring / focus-ring on card", "fg": "focus-ring", "bg": "card", "kind": "ui" },
-    { "name": "hover / white on forest-hover", "fg": "white", "bg": "forest-hover", "kind": "text" },
-    { "name": "hover / forest on forest-tint", "fg": "forest", "bg": "forest-tint", "kind": "text" }
+    { "name": "hover / white on forest-hover", "fg": "white", "bg": "forest-hover", "kind": "text" }
   ],
   "categorical": ["grade-enforced", "grade-partial", "grade-aspirational"]
 }

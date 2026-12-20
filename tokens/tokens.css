@@ -89,6 +89,7 @@
     --color-amber: #8C5818;
     --color-amber-tint: #F3E8D6;
     --color-forest-hover: #073D2C;
+    --color-hairline: rgb(22 34 28 / 0.55);
     --color-focus-ring: #0C5A42;
     --font-display: "Space Grotesk", sans-serif;
     --font-mono: "IBM Plex Mono", monospace;
@@ -174,6 +175,7 @@
     --bnd-color-amber: #8C5818;
     --bnd-color-amber-tint: #F3E8D6;
     --bnd-color-forest-hover: #073D2C;
+    --bnd-color-hairline: rgb(22 34 28 / 0.55);
     --bnd-color-focus-ring: #0C5A42;
     --bnd-font-display: "Space Grotesk", sans-serif;
     --bnd-font-mono: "IBM Plex Mono", monospace;
