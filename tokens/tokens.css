@@ -3,9 +3,9 @@
 @layer baobab {
   @property --color-forest { syntax: "<color>"; inherits: true; initial-value: #0C5A42; }
   @property --color-forest-deep { syntax: "<color>"; inherits: true; initial-value: #073D2C; }
-  @property --color-paper { syntax: "<color>"; inherits: true; initial-value: #F3F3F3; }
+  @property --color-paper { syntax: "<color>"; inherits: true; initial-value: #F5F5F5; }
   @property --color-card { syntax: "<color>"; inherits: true; initial-value: #FFFFFF; }
-  @property --color-card-alt { syntax: "<color>"; inherits: true; initial-value: #F3F3F3; }
+  @property --color-card-alt { syntax: "<color>"; inherits: true; initial-value: #F5F5F5; }
   @property --color-ink { syntax: "<color>"; inherits: true; initial-value: #16221C; }
   @property --color-ink-soft { syntax: "<color>"; inherits: true; initial-value: #5C6B63; }
   @property --color-ink-mono { syntax: "<color>"; inherits: true; initial-value: #5C6B63; }
@@ -67,9 +67,9 @@
     /* baobab tokens — clean semantic names, no defensive prefix (the @layer is the namespace) */
     --color-forest: #0C5A42;
     --color-forest-deep: #073D2C;
-    --color-paper: #F3F3F3;
+    --color-paper: #F5F5F5;
     --color-card: #FFFFFF;
-    --color-card-alt: #F3F3F3;
+    --color-card-alt: #F5F5F5;
     --color-ink: #16221C;
     --color-ink-soft: #5C6B63;
     --color-ink-mono: #5C6B63;
@@ -148,9 +148,9 @@
        own custom-property namespace). The destination is unchanged: the clean names above. */
     --bnd-color-forest: #0C5A42;
     --bnd-color-forest-deep: #073D2C;
-    --bnd-color-paper: #F3F3F3;
+    --bnd-color-paper: #F5F5F5;
     --bnd-color-card: #FFFFFF;
-    --bnd-color-card-alt: #F3F3F3;
+    --bnd-color-card-alt: #F5F5F5;
     --bnd-color-ink: #16221C;
     --bnd-color-ink-soft: #5C6B63;
     --bnd-color-ink-mono: #5C6B63;

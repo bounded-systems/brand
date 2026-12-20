@@ -10,7 +10,7 @@ export const tokens = {
     "green-300": "#bbd1ca", // Muted mint — text on forest (AA, 5.1:1)
     "green-500": "#58b196", // Bright sage — hairline/border on forest (non-text AA, 3.19:1; CVD-safe)
     "green-600": "#5f8971", // Deep sage — functional border/divider on LIGHT surfaces (non-text AA ≥3:1 on white/paper/tint; CVD-safe)
-    paper: "#f3f3f3", // Neutral paper (was warm cream #EDEAE1, dropped as an AI-default cream palette)
+    paper: "#f5f5f5", // Neutral paper, oklch(97.02% 0 0): the lightest neutral at least 1 JND (dEOK 0.02) from every other light surface (was warm cream #EDEAE1, dropped as an AI-default cream palette)
     white: "#ffffff",
     "ink-900": "#16221c", // Near-black ink
     "ink-600": "#5c6b63", // Muted ink (secondary + mono-label text — one canonical muted grey)
@@ -34,9 +34,9 @@ export const tokens = {
   color: {
     forest: "#0c5a42", // Primary brand fill
     "forest-deep": "#073d2c", // Pressed / deep surfaces
-    paper: "#f3f3f3", // App background, neutral
+    paper: "#f5f5f5", // App background, neutral
     card: "#ffffff", // Card surface
-    "card-alt": "#f3f3f3", // Light avatar fill — alias of paper (collapsed from cream #F4F1EA; ΔE 1.78 was an imperceptible near-duplicate)
+    "card-alt": "#f5f5f5", // Light avatar fill — alias of paper (collapsed from cream #F4F1EA; ΔE 1.78 was an imperceptible near-duplicate)
     ink: "#16221c", // Primary text
     "ink-soft": "#5c6b63", // Secondary text
     "ink-mono": "#5c6b63", // Mono label / slug text — alias of ink-soft (collapsed from ink-500 #5E6B62; ΔE 0.92 was an imperceptible near-duplicate)

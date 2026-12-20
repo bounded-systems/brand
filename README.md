@@ -150,7 +150,7 @@ reaches the surface as a reviewed pin bump.
 | `forest-deep` | `#073D2C` | pressed / deep |
 | `forest-tint` | `#E2EBE6` | subtle tinted surface |
 | `forest-soft` | `#D2E0D8` | fills / borders on tinted surfaces |
-| `paper` | `#F3F3F3` | app background, neutral |
+| `paper` | `#F5F5F5` | app background, neutral |
 | `card` | `#FFFFFF` | card surface (aliases `white`) |
 | `card-alt` | `#F4F1EA` | light avatar fill |
 | `ink` | `#16221C` | primary text |
