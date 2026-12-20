@@ -1,0 +1,40 @@
+name: type
+
+# Brand's type scale (type/scale.json) and its Lean proofs.
+# gen.mjs --check fails if tokens/tokens.json's font sizes drifted from the scale, or if
+# the generated Lean term no longer matches the shipped values. A failing `lake build`
+# IS the red check: the theorems are evaluated on the real tokens. Same shape as
+# colors.yml. Egress: elan.lean-lang.org and releases.lean-lang.org for the toolchain.
+on:
+  push:
+    paths:
+      - "tokens/tokens.json"
+      - "type/**"
+      - ".github/workflows/type.yml"
+  pull_request:
+    paths:
+      - "tokens/tokens.json"
+      - "type/**"
+      - ".github/workflows/type.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20
+      - name: Fail on type-scale drift
+        run: node type/gen.mjs --check
+      - name: Install elan (toolchain pinned by type/lean-toolchain)
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://elan.lean-lang.org/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check the proofs
+        working-directory: type
+        run: lake build
