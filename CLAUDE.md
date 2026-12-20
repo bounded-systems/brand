@@ -38,3 +38,26 @@
    THIS repo only — no org-level `[settings]`/`[org]` changes, no cross-repo
    work.
 <!-- bounded-systems-org:end -->
+
+## Design tells to avoid
+
+Agent-facing; this is not public copy. Under `.claude/settings.json`, a `PostToolUse` hook
+runs `tools/design-check.sh` (Impeccable `detect`, pinned engine, advisory) after an
+Edit or Write to a `*.css` or `*.html` file or to `tokens/tokens.json`. It reports
+findings as **rule ← token → token-level fix**. It never blocks.
+CI runs the same check in `.github/workflows/design-check.yml`, and that job always passes.
+
+- Values live here, in brand tokens. Fix a finding by changing a token in
+  `tokens/tokens.json`, never by hard-coding a value in a component or a consumer.
+  baobab holds structure and no values.
+- Avoid these: an eyebrow chip or kicker above a hero h1; a hero followed by three cards;
+  cream or indigo defaults; one radius everywhere; emoji as icons; focus, hover, active
+  and disabled states that were never designed.
+- `design-check.ignores.json` lists rules that brand has acknowledged, each with a reason.
+  Today that is Space Grotesk (`overused-font`) and the paper #EDEAE1 (`cream-palette`),
+  both pending Bobby's decision. Do not "fix" them, and do not add an ignore without
+  his word.
+- Where the check overlaps lone or the token-a11y suite (contrast, tiny text), those
+  win, and design-check says so.
+- Never rewrite public copy to make a detector pass. The check drops text-content rules.
+- Design: `~/.lobby/ops/decisions/DESIGN-design-tell-loop-baobab-2026-12-20.md`.
