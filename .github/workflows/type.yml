@@ -4,7 +4,9 @@ name: type
 # gen.mjs --check fails if tokens/tokens.json's font sizes drifted from the scale, or if
 # the generated Lean term no longer matches the shipped values. A failing `lake build`
 # IS the red check: the theorems are evaluated on the real tokens. Same shape as
-# colors.yml. Egress: elan.lean-lang.org and releases.lean-lang.org for the toolchain.
+# colors.yml. Egress: github.com (elan v4.5.0 release, sha256-pinned, no piped installer) and
+# releases.lean-lang.org (toolchain pinned by type/lean-toolchain).
+# Last step: every token is proven or blessed (aya's evidence gate, run on type/).
 on:
   push:
     paths:
@@ -23,6 +25,7 @@ permissions:
 jobs:
   proofs:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -30,11 +33,20 @@ jobs:
           node-version: 20
       - name: Fail on type-scale drift
         run: node type/gen.mjs --check
-      - name: Install elan (toolchain pinned by type/lean-toolchain)
+      - name: Install elan v4.5.0 (sha256-pinned release, no piped installer)
         run: |
-          curl --proto '=https' --tlsv1.2 -sSf https://elan.lean-lang.org/elan-init.sh \
-            | sh -s -- -y --default-toolchain none
+          curl -sSfL -o elan.tgz https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tgz" | sha256sum -c -
+          tar xzf elan.tgz && ./elan-init -y --default-toolchain none && rm -f elan-init elan.tgz
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - name: Check the proofs
+      - name: Check the proofs (a sorry fails it)
         working-directory: type
-        run: lake build
+        shell: bash
+        run: |
+          set -o pipefail
+          lake build 2>&1 | tee build.log
+          ! grep -n "declaration uses 'sorry'" build.log
+      - name: Every token proven or blessed
+        # Red until type/scale and type/roles carry the owner's hanko blessing over their
+        # current pins. A changed scale.json unblesses itself.
+        run: node type/tools/evidence-check.mjs type
