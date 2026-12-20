@@ -53,11 +53,11 @@ CI runs the same check in `.github/workflows/design-check.yml`, and that job alw
 - Avoid these: an eyebrow chip or kicker above a hero h1; a hero followed by three cards;
   cream or indigo defaults; one radius everywhere; emoji as icons; focus, hover, active
   and disabled states that were never designed.
-- `design-check.ignores.json` lists rules that brand has acknowledged, each with a reason.
-  Today that is Space Grotesk (`overused-font`) and the paper #EDEAE1 (`cream-palette`),
-  both pending Bobby's decision. Do not "fix" them, and do not add an ignore without
-  his word.
-- Where the check overlaps lone or the token-a11y suite (contrast, tiny text), those
-  win, and design-check says so.
-- Never rewrite public copy to make a detector pass. The check drops text-content rules.
+- Every flag is a fix (Bobby, 2026-12-20: trust the feedback even when it looks wrong).
+  Keep no ignore lists, baselines or allowlists. When a flag looks like a false positive,
+  note it in the PR as evidence about the detector, and fix it anyway.
+- Where the check overlaps lone or the token-a11y suite (contrast, tiny text), it says
+  so; lone stays the accessibility authority.
+- Never rewrite public copy to make a detector pass. The hook leaves out text-content
+  rules. CI lists them as copy for Bobby's own words.
 - Design: `~/.lobby/ops/decisions/DESIGN-design-tell-loop-baobab-2026-12-20.md`.
