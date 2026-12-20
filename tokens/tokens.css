@@ -20,10 +20,14 @@
   @property --color-clay-tint { syntax: "<color>"; inherits: true; initial-value: #F9EDE9; }
   @property --color-amber { syntax: "<color>"; inherits: true; initial-value: #8C5818; }
   @property --color-amber-tint { syntax: "<color>"; inherits: true; initial-value: #F3E8D6; }
+  @property --color-forest-hover { syntax: "<color>"; inherits: true; initial-value: #073D2C; }
+  @property --color-focus-ring { syntax: "<color>"; inherits: true; initial-value: #0C5A42; }
   @property --size-card { syntax: "<length>"; inherits: true; initial-value: 220px; }
   @property --size-card-sm { syntax: "<length>"; inherits: true; initial-value: 160px; }
   @property --size-container { syntax: "<length>"; inherits: true; initial-value: 1100px; }
   @property --size-wide { syntax: "<length>"; inherits: true; initial-value: 1280px; }
+  @property --focus-ring-width { syntax: "<length>"; inherits: true; initial-value: 2px; }
+  @property --focus-ring-offset { syntax: "<length>"; inherits: true; initial-value: 2px; }
   @property --radius-sm { syntax: "<length>"; inherits: true; initial-value: 8px; }
   @property --radius-md { syntax: "<length>"; inherits: true; initial-value: 12px; }
   @property --radius-lg { syntax: "<length>"; inherits: true; initial-value: 18px; }
@@ -84,6 +88,8 @@
     --color-clay-tint: #F9EDE9;
     --color-amber: #8C5818;
     --color-amber-tint: #F3E8D6;
+    --color-forest-hover: #073D2C;
+    --color-focus-ring: #0C5A42;
     --font-display: "Space Grotesk", sans-serif;
     --font-mono: "IBM Plex Mono", monospace;
     --text-micro: 0.625rem;
@@ -104,6 +110,8 @@
     --size-card-sm: 160px;
     --size-container: 1100px;
     --size-wide: 1280px;
+    --focus-ring-width: 2px;
+    --focus-ring-offset: 2px;
     --radius-sm: 8px;
     --radius-md: 12px;
     --radius-lg: 18px;
@@ -165,6 +173,8 @@
     --bnd-color-clay-tint: #F9EDE9;
     --bnd-color-amber: #8C5818;
     --bnd-color-amber-tint: #F3E8D6;
+    --bnd-color-forest-hover: #073D2C;
+    --bnd-color-focus-ring: #0C5A42;
     --bnd-font-display: "Space Grotesk", sans-serif;
     --bnd-font-mono: "IBM Plex Mono", monospace;
     --bnd-text-micro: 0.625rem;
@@ -185,6 +195,8 @@
     --bnd-size-card-sm: 160px;
     --bnd-size-container: 1100px;
     --bnd-size-wide: 1280px;
+    --bnd-focus-ring-width: 2px;
+    --bnd-focus-ring-offset: 2px;
     --bnd-radius-sm: 8px;
     --bnd-radius-md: 12px;
     --bnd-radius-lg: 18px;
