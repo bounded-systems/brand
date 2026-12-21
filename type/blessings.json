@@ -1,1 +1,15 @@
-{"blessings":[]}
+{
+  "sigCheck": "local-until-hanko",
+  "blessings": [
+    {
+      "subject": "type/scale",
+      "pin": "d5aa3cc305aac6c40a3f90806d7d1105cb19b4862f6fb13d10c112cf21373550",
+      "intent": null
+    },
+    {
+      "subject": "type/roles",
+      "pin": "822752fe45c2fa74b4acd52fa2c1e8eb0a825c933f6dd282d71d6095f59b6666",
+      "intent": null
+    }
+  ]
+}
