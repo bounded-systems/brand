@@ -14,7 +14,7 @@ brand/
 │   ├── tokens.css         ← generated CSS variables + text styles (do not hand-edit)
 │   └── build-tokens.mjs   ← generator; `--check` fails CI on drift
 ├── css/                   ← ready-to-link stylesheets for web consumers
-│   ├── fonts.css          ← @font-face Space Grotesk + IBM Plex Mono (self-hosted)
+│   ├── fonts.css          ← @font-face IBM Plex Sans + IBM Plex Mono (self-hosted)
 │   ├── fonts/             ← the woff2 files (OFL, latin subset) — no external CDN
 │   └── base.css           ← resets + element defaults on the tokens
 ├── mark/                  ← logo only, transparent
@@ -114,7 +114,7 @@ consumer fetches the manifest, picks a format, and **verifies the bytes by hash*
 [DTCG] conformance and the contract shape in CI, so the deployed surface can't
 drift from the spec.
 
-Fonts: [Space Grotesk] + [IBM Plex Mono] (Google Fonts).
+Fonts: [IBM Plex Sans] + [IBM Plex Mono], one Plex superfamily (OFL, self-hosted in `css/fonts/`).
 
 ## Content: brand copy and surface microcopy
 
@@ -150,7 +150,7 @@ reaches the surface as a reviewed pin bump.
 | `forest-deep` | `#073D2C` | pressed / deep |
 | `forest-tint` | `#E2EBE6` | subtle tinted surface |
 | `forest-soft` | `#D2E0D8` | fills / borders on tinted surfaces |
-| `paper` | `#EDEAE1` | app background, warm |
+| `paper` | `#F5F5F5` | app background, neutral |
 | `card` | `#FFFFFF` | card surface (aliases `white`) |
 | `card-alt` | `#F4F1EA` | light avatar fill |
 | `ink` | `#16221C` | primary text |
@@ -235,5 +235,6 @@ clips the door. Use the dedicated wide lockup instead:
   (Slack, X, iMessage) won't render an SVG OG image.
 
 [Space Grotesk]: https://fonts.google.com/specimen/Space+Grotesk
+[IBM Plex Sans]: https://fonts.google.com/specimen/IBM+Plex+Sans
 [IBM Plex Mono]: https://fonts.google.com/specimen/IBM+Plex+Mono
 [DTCG]: https://tr.designtokens.org/format/

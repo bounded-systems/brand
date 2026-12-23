@@ -42,7 +42,7 @@
   },
 
   "likeness": {
-    "$comment": "Hygiene (near-duplicate tokens, ΔE<~2 → warn) + distinctness (categorical status colours must stay separable under normal AND deuteranopia/protanopia/tritanopia → error). Aliases are recognised STRUCTURALLY, not by a manual ignore list: the layered DTCG source maps several semantic names onto one primitive value — card≡white (#FFFFFF), card-alt≡paper (#EDEAE1), ink-mono≡ink-soft (#5C6B63) — and conformance-kit ≥0.8.0 treats any identical-value pair as an intentional alias (noRedundantTokens counts only NEAR-but-distinct definitions). So no allow-list is needed: collapse a near-dup to an exact alias in tokens.json and the gate stops flagging it, unambiguously. The grade trio must not collapse.",
+    "$comment": "Hygiene (near-duplicate tokens, ΔE<~2 → warn) + distinctness (categorical status colours must stay separable under normal AND deuteranopia/protanopia/tritanopia → error). Aliases are recognised STRUCTURALLY, not by a manual ignore list: the layered DTCG source maps several semantic names onto one primitive value — card≡white (#FFFFFF), card-alt≡paper (#F5F5F5), ink-mono≡ink-soft (#5C6B63) — and conformance-kit ≥0.8.0 treats any identical-value pair as an intentional alias (noRedundantTokens counts only NEAR-but-distinct definitions). So no allow-list is needed: collapse a near-dup to an exact alias in tokens.json and the gate stops flagging it, unambiguously. The grade trio must not collapse.",
     "categorical": ["grade-enforced", "grade-partial", "grade-aspirational"],
     "thresholds": { "dupSeverity": "warn" }
   }
