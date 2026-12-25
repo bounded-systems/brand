@@ -24,7 +24,8 @@ brand/
 ├── avatar/                ← square masters (surfaces mask to rounded/circle)
 │   ├── avatar-forest.svg  ← recommended
 │   ├── avatar-light.svg
-│   └── avatar-{forest,light}-{200,280,420,460,1024}.png
+│   ├── avatar-forest-{200,280,420,460,1024}.png
+│   └── avatar-light-1024.png
 ├── lockup/                ← wide link-card lockup (OG 1.91:1, 1200×630)
 │   ├── lockup-forest.svg  ← repo social preview
 │   └── lockup-light.svg
@@ -149,18 +150,18 @@ reaches the surface as a reviewed pin bump.
 | `forest` | `#0C5A42` | primary fill, mark on light |
 | `forest-deep` | `#073D2C` | pressed / deep |
 | `forest-tint` | `#E2EBE6` | subtle tinted surface |
-| `forest-soft` | `#D2E0D8` | fills / borders on tinted surfaces |
+| `forest-soft` | `#5F8971` | fills / borders on tinted surfaces |
 | `paper` | `#EDEAE1` | app background, warm |
 | `card` | `#FFFFFF` | card surface (aliases `white`) |
-| `card-alt` | `#F4F1EA` | light avatar fill |
+| `card-alt` | `#EDEAE1` | light avatar fill |
 | `ink` | `#16221C` | primary text |
 | `ink-soft` | `#5C6B63` | secondary text |
-| `ink-mono` | `#5E6B62` | mono label / slug text (WCAG-AA on paper) |
-| `line` | `#E4E0D4` | hairline borders |
+| `ink-mono` | `#5C6B63` | mono label / slug text (WCAG-AA on paper) |
+| `line` | `#888374` | hairline borders |
 | `white` | `#FFFFFF` | mark on forest |
-| `clay` | `#A6432F` | accent / negative |
-| `clay-tint` | `#F2DED8` | negative surface |
-| `amber` | `#B5762A` | caution / highlight |
+| `clay` | `#9F3E2B` | accent / negative |
+| `clay-tint` | `#F9EDE9` | negative surface |
+| `amber` | `#8C5818` | caution / highlight |
 | `amber-tint` | `#F3E8D6` | caution surface |
 
 ### Grade colors
