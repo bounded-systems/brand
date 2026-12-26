@@ -37,7 +37,10 @@
     "$comment": "The cross-cutting guard. Every place the brand reduces a foreground's opacity over a known backdrop, so the gate composites it and checks the EFFECTIVE contrast. These are the post-fix values (the three regressions the suite caught are fixed): the résumé contact separator no longer carries opacity (solid 5.28:1), and the contact-link underline is raised to 60% so its composited hairline clears the 3:1 non-text floor.",
     "usages": [
       { "name": "résumé contact separator · (solid; opacity removed)", "fg": "grade-enforced-on-dark", "bg": "forest", "opacity": 1, "kind": "text" },
-      { "name": "résumé contact-link underline (white@.60 on forest)", "fg": "white", "bg": "forest", "opacity": 0.6, "kind": "ui" }
+      { "name": "résumé contact-link underline (white@.60 on forest)", "fg": "white", "bg": "forest", "opacity": 0.6, "kind": "ui" },
+      { "name": "color.hairline (ink@.55) on paper", "fg": "ink", "bg": "paper", "opacity": 0.55, "kind": "ui" },
+      { "name": "color.hairline (ink@.55) on card", "fg": "ink", "bg": "card", "opacity": 0.55, "kind": "ui" },
+      { "name": "color.hairline (ink@.55) on forest-tint", "fg": "ink", "bg": "forest-tint", "opacity": 0.55, "kind": "ui" }
     ]
   },
 
