@@ -1,0 +1,21 @@
+{
+  "$description": "Brand's type scale: the one place font sizes are chosen. type/gen.mjs derives every primitive.font-size-* and size.text-* in tokens/tokens.json from it; type/BrandType proves the shipped values are this scale. Edit here, then run `node type/gen.mjs`.",
+  "base": { "px": 16, "$description": "Body size, the browser default 1rem." },
+  "ratio": { "num": 9, "den": 8, "$description": "Major second. Small enough that the 7 steps in use cover 14–52px without holes; each step in use is ≥ 10% from the next (proved)." },
+  "floor": { "px": 12, "$description": "UI text floor (WCAG 1.4.4 support; Impeccable undersized-ui-text; ai-design-tells B4). Every size.text-* is proved ≥ this. The smallest step shipped is 14." },
+  "maxSizes": 7,
+  "steps": {
+    "text-micro": -1,
+    "text-label": -1,
+    "text-caption": -1,
+    "text-small": -1,
+    "text-meta": -1,
+    "text-body": 0,
+    "text-lead": 1,
+    "text-title": 1,
+    "text-h3": 3,
+    "text-h2": 4,
+    "text-h1": 9,
+    "text-display": 10
+  }
+}

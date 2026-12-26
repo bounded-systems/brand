@@ -19,14 +19,10 @@ export const tokens = {
     "clay-100": "#f9ede9", // Clay wash (lightened so clay-on-clay-tint text clears 4.5:1 on all CVD variants — deuteranopia was 4.22:1 at #F2DED8)
     "amber-600": "#8c5818", // Amber — text AA + CVD-safe (≥4.5:1 under deuteranopia/protanopia/tritanopia on paper & amber wash)
     "amber-100": "#f3e8d6", // Amber wash
-    "font-size-10": "0.625rem",
-    "font-size-11": "0.6875rem",
-    "font-size-12": "0.75rem",
-    "font-size-13": "0.8125rem",
     "font-size-14": "0.875rem",
     "font-size-16": "1rem",
     "font-size-18": "1.125rem",
-    "font-size-24": "1.5rem",
+    "font-size-23": "1.4375rem",
     "font-size-26": "1.625rem",
     "font-size-46": "2.875rem",
     "font-size-52": "3.25rem",
@@ -57,15 +53,15 @@ export const tokens = {
     mono: ["IBM Plex Mono","monospace"], // Labels, slugs, code
   },
   size: {
-    "text-micro": "0.625rem", // Micro labels / tags (10px).
-    "text-label": "0.6875rem", // Mono labels / slugs (11px).
-    "text-caption": "0.75rem", // Captions, fine print (12px).
-    "text-small": "0.8125rem", // Small / dense UI text (13px).
+    "text-micro": "0.875rem", // Micro labels / tags (14px).
+    "text-label": "0.875rem", // Mono labels / slugs (14px).
+    "text-caption": "0.875rem", // Captions, fine print (14px).
+    "text-small": "0.875rem", // Small / dense UI text (14px).
     "text-meta": "0.875rem", // Secondary / metadata text (14px).
     "text-body": "1rem", // Body — 16px root so primary body clears the APCA size-aware comfort tier (Lc ≥90), and scales with the user's font-size preference.
     "text-lead": "1.125rem", // Lead paragraphs / large body (18px).
     "text-title": "1.125rem", // Card / section titles (18px).
-    "text-h3": "1.5rem", // Sub-heading (24px).
+    "text-h3": "1.4375rem", // Sub-heading (23px).
     "text-h2": "1.625rem", // Heading (26px).
     "text-h1": "2.875rem", // Page heading (46px).
     "text-display": "3.25rem", // Hero / display (52px).
@@ -115,7 +111,7 @@ export const tokens = {
     h2: {"fontFamily":["Space Grotesk","sans-serif"],"fontSize":"1.625rem","fontWeight":600,"lineHeight":1.1,"letterSpacing":"-0.02em"},
     title: {"fontFamily":["Space Grotesk","sans-serif"],"fontSize":"1.125rem","fontWeight":600,"lineHeight":1.3,"letterSpacing":"-0.01em"},
     body: {"fontFamily":["Space Grotesk","sans-serif"],"fontSize":"1rem","fontWeight":400,"lineHeight":1.5,"letterSpacing":"0"},
-    label: {"fontFamily":["IBM Plex Mono","monospace"],"fontSize":"0.6875rem","fontWeight":500,"lineHeight":1,"letterSpacing":"0.14em","textTransform":"uppercase"}, // Slug / eyebrow: mono uppercase tracked label.
+    label: {"fontFamily":["IBM Plex Mono","monospace"],"fontSize":"0.875rem","fontWeight":500,"lineHeight":1,"letterSpacing":"0.14em","textTransform":"uppercase"}, // Slug / eyebrow: mono uppercase tracked label.
   },
 } as const;
 

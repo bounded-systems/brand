@@ -55,7 +55,7 @@ Wire the check into the pipeline so the CSS can never drift from the JSON:
 | Layer | What | Example |
 | --- | --- | --- |
 | **Primitive token** | one named value | `color.forest` = `#0C5A42` |
-| **Text style** (composite) | a recipe bundling primitives | `text.label` → mono + 11px + `0.14em` + uppercase |
+| **Text style** (composite) | a recipe bundling primitives | `text.label` → mono + 14px + `0.14em` + uppercase |
 | **Component** | the mark, built from tokens | `mark/*.svg` |
 
 The **slug / eyebrow** ("AVATAR SYSTEM · v1") is the `text.label` style — *not*

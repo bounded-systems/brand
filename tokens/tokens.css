@@ -86,15 +86,15 @@
     --color-amber-tint: #F3E8D6;
     --font-display: "Space Grotesk", sans-serif;
     --font-mono: "IBM Plex Mono", monospace;
-    --text-micro: 0.625rem;
-    --text-label: 0.6875rem;
-    --text-caption: 0.75rem;
-    --text-small: 0.8125rem;
+    --text-micro: 0.875rem;
+    --text-label: 0.875rem;
+    --text-caption: 0.875rem;
+    --text-small: 0.875rem;
     --text-meta: 0.875rem;
     --text-body: 1rem;
     --text-lead: 1.125rem;
     --text-title: 1.125rem;
-    --text-h3: 1.5rem;
+    --text-h3: 1.4375rem;
     --text-h2: 1.625rem;
     --text-h1: 2.875rem;
     --text-display: 3.25rem;
@@ -167,15 +167,15 @@
     --bnd-color-amber-tint: #F3E8D6;
     --bnd-font-display: "Space Grotesk", sans-serif;
     --bnd-font-mono: "IBM Plex Mono", monospace;
-    --bnd-text-micro: 0.625rem;
-    --bnd-text-label: 0.6875rem;
-    --bnd-text-caption: 0.75rem;
-    --bnd-text-small: 0.8125rem;
+    --bnd-text-micro: 0.875rem;
+    --bnd-text-label: 0.875rem;
+    --bnd-text-caption: 0.875rem;
+    --bnd-text-small: 0.875rem;
     --bnd-text-meta: 0.875rem;
     --bnd-text-body: 1rem;
     --bnd-text-lead: 1.125rem;
     --bnd-text-title: 1.125rem;
-    --bnd-text-h3: 1.5rem;
+    --bnd-text-h3: 1.4375rem;
     --bnd-text-h2: 1.625rem;
     --bnd-text-h1: 2.875rem;
     --bnd-text-display: 3.25rem;
@@ -256,7 +256,7 @@
   }
   .text-label, .bnd-text-label {
     font-family: "IBM Plex Mono", monospace;
-    font-size: 0.6875rem;
+    font-size: 0.875rem;
     font-weight: 500;
     line-height: 1;
     letter-spacing: 0.14em;
