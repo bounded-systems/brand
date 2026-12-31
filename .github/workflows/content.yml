@@ -12,6 +12,9 @@ on:
       - content/strings.json
       - content/grounding.json
 
+permissions:
+  contents: read
+
 jobs:
   audit:
     runs-on: ubuntu-latest
