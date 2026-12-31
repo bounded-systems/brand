@@ -11,5 +11,19 @@
     "allow": [
       "Bash(bash .claude/org-repair.sh)"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/tools/design-check.sh\" --hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
   }
 }

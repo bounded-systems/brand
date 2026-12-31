@@ -1,0 +1,31 @@
+name: design-check
+
+# Advisory design-tell check (Impeccable `detect`, rule-based) over the brand tokens.
+# It annotates findings and ALWAYS passes: the job is continue-on-error and the
+# script exits 0. There are no ignore lists: every flag is a fix (Bobby, 2026-12-20).
+# Nothing here blocks a merge until a per-rule false-positive rate is recorded (facto
+# research: decision:design-slop-detectors) and Bobby signs a rule.
+# The engine binary is downloaded from engine-v0.1.51 and checked against its pinned
+# sha256 in tools/design-check.sh. Only `detect` runs.
+
+on:
+  pull_request:
+    paths:
+      - "tokens/**"
+      - "css/**"
+      - "tools/design-check.sh"
+      - ".github/workflows/design-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  design-check:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
+      - name: Impeccable detect (advisory)
+        env:
+          CI: "true"
+        run: bash tools/design-check.sh --github tokens/tokens.css css/*.css
