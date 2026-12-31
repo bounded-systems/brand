@@ -20,6 +20,9 @@ on:
       - "deno.json"
       - ".github/workflows/tokens.yml"
 
+permissions:
+  contents: read
+
 jobs:
   drift:
     runs-on: ubuntu-latest
