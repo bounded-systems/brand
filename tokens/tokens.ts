@@ -51,6 +51,9 @@ export const tokens = {
     "clay-tint": "#f9ede9", // Negative surface
     amber: "#8c5818", // Caution / highlight
     "amber-tint": "#f3e8d6", // Caution surface
+    "forest-hover": "#073d2c", // Hover state of a forest fill (white text on it: 12.3:1)
+    hairline: "#16221c", // Translucent hairline border: ink-900 at 55% alpha, so it adapts to the surface beneath. Composited it stays a functional border, at least 3:1 on every light surface (3.55:1 on paper #EDEAE1, 3.66:1 on #F5F5F5, 3.75:1 on card, 3.53:1 on forest-tint; WCAG 1.4.11). Provisional until type-lean proves it.
+    "focus-ring": "#0c5a42", // Keyboard focus ring (:focus-visible). Drawn at size.focus-ring-offset so its adjacent colour is the surface, not the control: 6.8:1 on paper, 8.2:1 on card (WCAG 1.4.11 / 2.4.13 >=3:1). On a forest panel use color.white.
   },
   font: {
     display: ["Space Grotesk","sans-serif"], // Headings & UI
@@ -75,6 +78,8 @@ export const tokens = {
     "size-card-sm": "160px", // Min track width for a compact card grid (swatches, tiles).
     "size-container": "1100px", // Default page content max-width.
     "size-wide": "1280px", // Wide page content max-width.
+    "focus-ring-width": "2px", // Focus ring thickness (outline-width). 2px is the WCAG 2.4.13 minimum perimeter thickness.
+    "focus-ring-offset": "2px", // Gap between a control and its focus ring (outline-offset), so the ring sits against the surface colour.
   },
   radius: {
     "radius-sm": "8px", // Chips, tags, small controls
