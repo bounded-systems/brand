@@ -1,0 +1,8 @@
+name = "brand-type"
+version = "0.1.0"
+defaultTargets = ["BrandType"]
+
+# Core Lean only, like colors/: the proofs are finite integer arithmetic.
+
+[[lean_lib]]
+name = "BrandType"
